@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#F6F6F6</color><!-- Primary color (60%) - background -->
+    <color name="colorSecondary">#118A78</color><!-- Secondary color (30%) - buttons -->
+    <color name="black">#000000</color><!-- Accent color (10%) - texts -->
+
+    <!-- Other colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="gray">#838383</color>
+    <color name="error_red">#F44336</color>
+    <color name="blue">#133BBF</color>
+    <color name="colorSecondaryDark">#00A041</color>
+    <color name="colorSecondaryLight">#33D56F</color>
+    <color name="dark_text">#1A1A1A</color>
+    <color name="light_gray">#C7C7CC</color>
+    <color name="input_background">#F2F2F7</color>
+    <color name="switch_background">#F0F0F5</color>
+    <color name="divider_color">#E5E5EA</color>
+    <color name="facebook_blue">#1877F2</color>
+    <color name="mood_card_background">#F8F9FA</color>
+    <color name="mood_card_selected">#E8F5E8</color>
+    <color name="icon_background">#F0F0F5</color>
+    <color name="mood_indicator_background">#E8F5E8</color>
+
+    <!-- Modern colors -->
+    <color name="background_color">#FAFAFA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6B7280</color>
+
+    <!-- Progress card gradient -->
+    <color name="card_gradient_start">#29C5AE</color>
+    <color name="card_gradient_end">#0B7368</color>
+    <color name="progress_text_secondary">#E0E7FF</color>
+
+    <!-- Switch colors -->
+    <color name="switch_track_checked">#118A78</color>
+    <color name="switch_track_unchecked">#E5E7EB</color>
+
+    <!-- Hydration section -->
+    <color name="hydration_icon_color">#3B82F6</color>
+    <color name="reminder_background">#F8FAFC</color>
+    <color name="reminder_icon_color">#6B7280</color>
+
+    <!-- Spinner -->
+    <color name="spinner_background">#FFFFFF</color>
+    <color name="spinner_border">#E5E7EB</color>
+
+    <!-- Badge -->
+    <color name="badge_background">#F3F4F6</color>
+
+    <!-- FAB -->
+    <color name="fab_background">#667eea</color>
+    <color name="fab_ripple">#4F46E5</color>
+    
+    <!-- Onboarding colors -->
+    <color name="purple">#118A78</color>
+    <color name="option_background">#F8F9FA</color>
+    <color name="option_border">#E5E7EB</color>
+    
+    <!-- Motivational Quote Cards -->
+    <color name="quote_card_background">#FFF8E1</color>
+    <color name="quote_card_background_2">#E8F5E8</color>
+    <color name="quote_icon_color">#FF9800</color>
+    <color name="quote_icon_color_2">#4CAF50</color>
+    <color name="quote_text_color">#E65100</color>
+    <color name="quote_text_color_2">#2E7D32</color>
+    <color name="quote_author_color">#BF360C</color>
+    <color name="quote_author_color_2">#1B5E20</color>
+</resources>
